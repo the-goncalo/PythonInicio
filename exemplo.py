@@ -1,3 +1,7 @@
 print("Olá Mundo!")
 print("O meu nome é Gonçalo.")
-5 + 4
+idade = 27
+print(idade)
+print("Primeiro Teste Python")
+curso = "Python desenvolvedor Udemy"
+print(curso)
